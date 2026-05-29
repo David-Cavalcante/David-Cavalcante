@@ -1,4 +1,4 @@
-# Olá, eu sou [David Cavalcante]! 🚀
+# Olá, eu sou David Cavalcante! 🚀
 
 Sou Analista de Sistemas e Desenvolvedor Web, apaixonado por tecnologia, automação e criação de soluções modernas utilizando HTML, CSS, Python e bancos de dados SQL.
 
