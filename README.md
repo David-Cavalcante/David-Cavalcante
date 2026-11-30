@@ -33,22 +33,18 @@
 
 Sou **Analista de Sistemas e Desenvolvedor**, focado em unir **software, dados e automação** para construir ferramentas reais que facilitam rotinas e geram inteligência de negócio.
 
-- 💻 Desenvolvimento Web, Desktop e APIs
-- 📊 Análise de Dados, Power BI e IA
-- ⚙️ Automação de processos e operações de TI
+- 💻 **Desenvolvimento:** Aplicações Web, sistemas desktop e integrações via API
+- 📊 **Dados & BI:** Dashboards estratégicos em Power BI, análise exploratória e soluções com IA
+- ⚙️ **Automação & TI:** Otimização de fluxos, suporte técnico inteligente e redução de tarefas manuais
 
-<details open>
-  <summary><b>⚡ Clique para abrir/fechar meu perfil técnico</b></summary>
+<details>
+  <summary><b>⚡ Clique para ver meu foco atual</b></summary>
   <br/>
-
-```python
-david = {
-    "cargo": "Analista de Sistemas & Desenvolvedor",
-    "foco": ["Web/Desktop", "Dados & BI", "Automação de TI"],
-    "projetos": ["InnovaNexus", "Power BI", "Dtech Desk"],
-    "status": "Sempre construindo algo novo 🚀"
-}
-```
+  <ul>
+    <li>🧠 Evoluindo a plataforma <b>InnovaNexus</b> (Auto BI com Inteligência Artificial)</li>
+    <li>🗄️ Aprofundando conhecimentos em <b>Banco de Dados, SQL e Engenharia de Dados</b></li>
+    <li>🤖 Criando automações práticas para <b>Operações de TI e Helpdesk</b></li>
+  </ul>
 </details>
 
 <br clear="both"/>
@@ -127,6 +123,8 @@ david = {
     </td>
   </tr>
 </table>
+
+---
 
 <a id="stack"></a>
 ## 🧰 Stack Tecnológica
