@@ -29,7 +29,13 @@
 <a id="sobre"></a>
 ## 👨‍💻 Sobre mim
 
+<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animação de programação" />
+
 Sou **Analista de Sistemas e Desenvolvedor**, focado em unir **software, dados e automação** para construir ferramentas reais que facilitam rotinas e geram inteligência de negócio.
+
+- 💻 Desenvolvimento Web, Desktop e APIs
+- 📊 Análise de Dados, Power BI e IA
+- ⚙️ Automação de processos e operações de TI
 
 <details open>
   <summary><b>⚡ Clique para abrir/fechar meu perfil técnico</b></summary>
@@ -38,36 +44,89 @@ Sou **Analista de Sistemas e Desenvolvedor**, focado em unir **software, dados e
 ```python
 david = {
     "cargo": "Analista de Sistemas & Desenvolvedor",
-    "foco": ["Desenvolvimento Web/Desktop", "Análise de Dados & BI", "Automação de TI"],
-    "projetos_ativos": ["InnovaNexus (Auto BI + IA)", "Dashboards Power BI", "Sistemas de Chamados"],
+    "foco": ["Web/Desktop", "Dados & BI", "Automação de TI"],
+    "projetos": ["InnovaNexus", "Power BI", "Dtech Desk"],
     "status": "Sempre construindo algo novo 🚀"
 }
 ```
 </details>
+
+<br clear="both"/>
 
 ---
 
 <a id="projetos"></a>
 ## 🚀 Projetos em Destaque
 
-*Clique em qualquer card abaixo para abrir o repositório diretamente:*
-
-<div align="center">
-  <a href="https://github.com/David-Cavalcante/-InnovaNexus-Plataforma-Auto-BI-com-Intelig-ncia-Artificial">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=David-Cavalcante&repo=-InnovaNexus-Plataforma-Auto-BI-com-Intelig-ncia-Artificial&theme=tokyonight&bg_color=0d1117&title_color=22d3ee&icon_color=0ea5e9&border_color=1e293b" alt="InnovaNexus" />
-  </a>
-  <a href="https://github.com/David-Cavalcante/Projetos-Power-BI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=David-Cavalcante&repo=Projetos-Power-BI&theme=tokyonight&bg_color=0d1117&title_color=22d3ee&icon_color=0ea5e9&border_color=1e293b" alt="Projetos Power BI" />
-  </a>
-  <a href="https://github.com/David-Cavalcante/Dtech_Desk-Sistema-de-Chamados">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=David-Cavalcante&repo=Dtech_Desk-Sistema-de-Chamados&theme=tokyonight&bg_color=0d1117&title_color=22d3ee&icon_color=0ea5e9&border_color=1e293b" alt="Dtech Desk" />
-  </a>
-  <a href="https://github.com/David-Cavalcante/AppDesktop">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=David-Cavalcante&repo=AppDesktop&theme=tokyonight&bg_color=0d1117&title_color=22d3ee&icon_color=0ea5e9&border_color=1e293b" alt="App Desktop" />
-  </a>
-</div>
-
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🧠 InnovaNexus — Auto BI com IA</h3>
+      <p align="center">
+        Plataforma inteligente de análise de dados e BI automatizado com apoio de Inteligência Artificial.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/IA-0ea5e9?style=flat-square&logo=openai&logoColor=white" />
+        <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/David-Cavalcante/-InnovaNexus-Plataforma-Auto-BI-com-Intelig-ncia-Artificial">
+          <img src="https://img.shields.io/badge/Ver_Repositório-0ea5e9?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📈 Dashboards Power BI</h3>
+      <p align="center">
+        Coleção de painéis interativos, modelagem de dados e indicadores estratégicos de negócio.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" />
+        <img src="https://img.shields.io/badge/SQL-0EA5E9?style=flat-square&logo=databricks&logoColor=white" />
+        <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/David-Cavalcante/Projetos-Power-BI">
+          <img src="https://img.shields.io/badge/Ver_Repositório-0ea5e9?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎫 Dtech Desk — Chamados</h3>
+      <p align="center">
+        Sistema para gestão, controle e roteamento de tickets e suporte técnico em TI.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Web-22d3ee?style=flat-square&logo=html5&logoColor=111827" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" />
+        <img src="https://img.shields.io/badge/TI-0f172a?style=flat-square&logo=probot&logoColor=22d3ee" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/David-Cavalcante/Dtech_Desk-Sistema-de-Chamados">
+          <img src="https://img.shields.io/badge/Ver_Repositório-0ea5e9?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🖥️ App Desktop</h3>
+      <p align="center">
+        Aplicação desktop desenvolvida para automação de rotinas e gestão operacional.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      </p>
+      <p align="center">
+        <a href="https://github.com/David-Cavalcante/AppDesktop">
+          <img src="https://img.shields.io/badge/Ver_Repositório-0ea5e9?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <a id="stack"></a>
 ## 🧰 Stack Tecnológica
