@@ -27,7 +27,7 @@
 ---
 
 <a id="sobre"></a>
-## 👨‍💻 Sobre mim
+## Sobre mim
 
 <img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animação de programação" />
 
@@ -52,7 +52,7 @@ Sou **Analista de Sistemas e Desenvolvedor**, focado em unir **software, dados e
 ---
 
 <a id="projetos"></a>
-## 🚀 Projetos em Destaque
+## Projetos em Destaque
 
 <table>
   <tr>
