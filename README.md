@@ -1,110 +1,120 @@
 <div align="center">
 
 <!-- Header animado -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:22d3ee&height=190&section=header&text=David%20Cavalcante&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Tecnologia%20%7C%20Desenvolvimento%20%7C%20Dados%20%26%20IA&descAlignY=58&descSize=18" alt="Cabeçalho animado de David Cavalcante" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:22d3ee&height=200&section=header&text=David%20Cavalcante&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Tecnologia%20%7C%20Desenvolvimento%20%7C%20Dados&descAlignY=60&descSize=18" alt="Cabeçalho animado de David Cavalcante" />
 
-<!-- Texto digitado dinamicamente -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Analista+de+Sistemas+%26+Desenvolvedor+Web;An%C3%A1lise+de+Dados%2C+BI+%26+Intelig%C3%AAncia+Artificial;Automa%C3%A7%C3%A3o+de+Processos+%26+Solu%C3%A7%C3%B5es+em+TI" alt="Typing SVG" />
+<!-- Texto animado estilo terminal -->
+<a href="https://github.com/David-Cavalcante">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&multiline=false&width=700&lines=%3E_+Analista+de+Sistemas+%26+Desenvolvedor+Web;%3E_+Engenharia+de+Dados%2C+Power+BI+%26+IA;%3E_+Automa%C3%A7%C3%A3o+de+Processos+%26+Solu%C3%A7%C3%B5es+em+TI" alt="Terminal animado" />
 </a>
 
 <br/>
 
-<!-- Badges de status e visitas -->
+<!-- Menu de navegação clicável -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=David-Cavalcante&label=VISITAS%20NO%20PERFIL&color=0ea5e9&style=for-the-badge" alt="Contador de visitas" />
-  <img src="https://img.shields.io/badge/Foco-Dados%20%7C%20Dev%20%7C%20Automa%C3%A7%C3%A3o-0f172a?style=for-the-badge&logo=probot&logoColor=22d3ee" alt="Foco" />
+  <a href="#sobre"><img src="https://img.shields.io/badge/Sobre_Mim-0f172a?style=for-the-badge&logo=dev.to&logoColor=22d3ee" alt="Sobre Mim" /></a>
+  <a href="#projetos"><img src="https://img.shields.io/badge/Projetos-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee" alt="Projetos" /></a>
+  <a href="#stack"><img src="https://img.shields.io/badge/Tecnologias-0f172a?style=for-the-badge&logo=visualstudiocode&logoColor=22d3ee" alt="Tecnologias" /></a>
+  <a href="#metricas"><img src="https://img.shields.io/badge/Métricas-0f172a?style=for-the-badge&logo=databricks&logoColor=22d3ee" alt="Métricas" /></a>
+  <a href="#contato"><img src="https://img.shields.io/badge/Contato-0ea5e9?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="Contato" /></a>
 </p>
+
+<!-- Contador de visitas -->
+<img src="https://komarev.com/ghpvc/?username=David-Cavalcante&label=VISITAS&color=0ea5e9&style=flat-square" alt="Visitas no perfil" />
 
 </div>
 
 ---
 
+<a id="sobre"></a>
 ## 👨‍💻 Sobre mim
 
-Sou **Analista de Sistemas e Desenvolvedor**, focado em unir **engenharia de software, análise de dados e automação** para resolver problemas reais. Gosto de transformar dados brutos em dashboards interativos e ideias em aplicações funcionais.
+Sou **Analista de Sistemas e Desenvolvedor**, focado em unir **software, dados e automação** para construir ferramentas reais que facilitam rotinas e geram inteligência de negócio.
 
-- 💻 **Desenvolvimento:** Aplicações Web, sistemas desktop e integrações via API
-- 📊 **Dados & BI:** Dashboards estratégicos, análise exploratória e soluções com IA
-- ⚙️ **Automação & TI:** Otimização de fluxos, suporte técnico inteligente e redução de tarefas manuais
-- 🚀 **Em evolução constante:** Explorando novas arquiteturas de banco de dados e inteligência artificial
-
-<details>
-  <summary><b>⚡ Clique para ver meu foco atual e interesses técnicos</b></summary>
+<details open>
+  <summary><b>⚡ Clique para abrir/fechar meu perfil técnico</b></summary>
   <br/>
-  <ul>
-    <li>🧠 Construindo soluções de <b>Auto BI com Inteligência Artificial</b></li>
-    <li>🗄️ Aprofundando estudos em <b>Banco de Dados, SQL avançado e Engenharia de Dados</b></li>
-    <li>🤖 Desenvolvendo automações para rotinas de <b>Operações de TI e Helpdesk</b></li>
-  </ul>
+
+```python
+david = {
+    "cargo": "Analista de Sistemas & Desenvolvedor",
+    "foco": ["Desenvolvimento Web/Desktop", "Análise de Dados & BI", "Automação de TI"],
+    "projetos_ativos": ["InnovaNexus (Auto BI + IA)", "Dashboards Power BI", "Sistemas de Chamados"],
+    "status": "Sempre construindo algo novo 🚀"
+}
+```
 </details>
 
 ---
 
+<a id="projetos"></a>
+## 🚀 Projetos em Destaque
+
+*Clique em qualquer card abaixo para abrir o repositório diretamente:*
+
+<div align="center">
+  <a href="https://github.com/David-Cavalcante/-InnovaNexus-Plataforma-Auto-BI-com-Intelig-ncia-Artificial">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=David-Cavalcante&repo=-InnovaNexus-Plataforma-Auto-BI-com-Intelig-ncia-Artificial&theme=tokyonight&bg_color=0d1117&title_color=22d3ee&icon_color=0ea5e9&border_color=1e293b" alt="InnovaNexus" />
+  </a>
+  <a href="https://github.com/David-Cavalcante/Projetos-Power-BI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=David-Cavalcante&repo=Projetos-Power-BI&theme=tokyonight&bg_color=0d1117&title_color=22d3ee&icon_color=0ea5e9&border_color=1e293b" alt="Projetos Power BI" />
+  </a>
+  <a href="https://github.com/David-Cavalcante/Dtech_Desk-Sistema-de-Chamados">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=David-Cavalcante&repo=Dtech_Desk-Sistema-de-Chamados&theme=tokyonight&bg_color=0d1117&title_color=22d3ee&icon_color=0ea5e9&border_color=1e293b" alt="Dtech Desk" />
+  </a>
+  <a href="https://github.com/David-Cavalcante/AppDesktop">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=David-Cavalcante&repo=AppDesktop&theme=tokyonight&bg_color=0d1117&title_color=22d3ee&icon_color=0ea5e9&border_color=1e293b" alt="App Desktop" />
+  </a>
+</div>
+
+---
+
+<a id="stack"></a>
 ## 🧰 Stack Tecnológica
 
 <div align="center">
-
-**Linguagens & Desenvolvimento**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,js,html,css,cpp&theme=dark" alt="Python, JavaScript, HTML, CSS, C++" />
-
-<br/><br/>
-
-**Dados, Banco de Dados & Ferramentas**
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,git,github,vscode&theme=dark" alt="PostgreSQL, Git, GitHub, VS Code" />
-
-<br/>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111827" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
-  <img src="https://img.shields.io/badge/SQL-0EA5E9?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
-</p>
-
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,postgres,git,github,vscode&theme=dark" alt="Stack principal" />
 </div>
+
+<br/>
+
+<details>
+  <summary><b>📊 Clique para ver ferramentas de Dados, BI & Automação</b></summary>
+  <br/>
+  <p align="center">
+    <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111827" alt="Power BI" />
+    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+    <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+    <img src="https://img.shields.io/badge/SQL-0EA5E9?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
+    <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  </p>
+</details>
 
 ---
 
-## 🚀 Projetos em Destaque
+<a id="metricas"></a>
+## 📊 Métricas Interativas
 
 <div align="center">
-
-| Projeto | Descrição & Foco |
-| :--- | :--- |
-| 🧠 **[InnovaNexus — Auto BI com IA](https://github.com/David-Cavalcante/-InnovaNexus-Plataforma-Auto-BI-com-Intelig-ncia-Artificial)** | Plataforma inteligente de análise de dados e BI automatizado com apoio de Inteligência Artificial. |
-| 📈 **[Dashboards Power BI](https://github.com/David-Cavalcante/Projetos-Power-BI)** | Coleção de painéis interativos, modelagem de dados e indicadores estratégicos de negócio. |
-| 🎫 **[Dtech Desk — Sistema de Chamados](https://github.com/David-Cavalcante/Dtech_Desk-Sistema-de-Chamados)** | Sistema para gestão, controle e roteamento de tickets e suporte técnico. |
-| 🖥️ **[App Desktop](https://github.com/David-Cavalcante/AppDesktop)** | Aplicação desktop desenvolvida para automação e gestão operacional. |
-
-</div>
-
----
-
-## 📊 Métricas & Atividade no GitHub
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=David-Cavalcante&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0d1117&title_color=22d3ee&icon_color=0ea5e9" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=David-Cavalcante&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee" alt="Linguagens mais usadas" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=David-Cavalcante&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=22d3ee&icon_color=0ea5e9&border_color=1e293b" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=David-Cavalcante&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=22d3ee&border_color=1e293b" alt="Linguagens mais usadas" />
 </div>
 
 <br/>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=David-Cavalcante&theme=tokyonight&hide_border=true&background=0d1117&ring=22d3ee&fire=0ea5e9&currStreakLabel=22d3ee" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=David-Cavalcante&bg_color=0d1117&color=22d3ee&line=0ea5e9&point=ffffff&area=true&hide_border=true" alt="Gráfico de Contribuições" />
-</div>
+<details>
+  <summary><b>📈 Clique para expandir o gráfico de contribuições e sequência de commits</b></summary>
+  <br/>
+  <div align="center">
+    <img src="https://streak-stats.demolab.com?user=David-Cavalcante&theme=tokyonight&background=0d1117&ring=22d3ee&fire=0ea5e9&currStreakLabel=22d3ee&border=1e293b" alt="GitHub Streak" />
+    <br/><br/>
+    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=David-Cavalcante&bg_color=0d1117&color=22d3ee&line=0ea5e9&point=ffffff&area=true&hide_border=true" alt="Gráfico de Contribuições" />
+  </div>
+</details>
 
 ---
 
+<a id="contato"></a>
 ## 🤝 Vamos conversar?
 
 <div align="center">
@@ -116,8 +126,6 @@ Sou **Analista de Sistemas e Desenvolvedor**, focado em unir **engenharia de sof
   </a>
 
   <br/><br/>
-
-  ⭐ *Se algum projeto chamou sua atenção, fique à vontade para explorar os repositórios ou mandar uma mensagem!*
 
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:0ea5e9,100:0f172a&height=100&section=footer" alt="Rodapé decorativo" />
 </div>
